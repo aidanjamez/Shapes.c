@@ -1,6 +1,6 @@
 # ASCII Shapes
 
-A collection of 3D rotating ASCII objects rendered entirely in terminal, written in C.
+A collection of 3D rotating ASCII objects rendered entirely in terminal, written in C. (By AI)
 
 This project builds off of the famous donut.c math by Andy Sloane, expanding the fixed-point 3D projection logic to render multiple distinct rotating geometries, including a cube, sphere, octahedron, and the original donut.
 
